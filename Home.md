@@ -2,7 +2,7 @@
 
 Modules:
 
-1. Companies 
+1. [Companies](https://github.com/sivabgs/erp/wiki/Companies)
 
 2. Marketting
 
